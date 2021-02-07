@@ -19,7 +19,7 @@ Spring Expressions begin with a # symbols:
 * == (eq)  Equals
 * != (ne)  Not Equals
 * <= (le)  Less Than or Equal to
-* >= (ge)  Greater Than or Equal to
+* \>= (ge)  Greater Than or Equal to
 
 Note*: In XML configuration, you cannot user < and > symbols from relational operators.
 
