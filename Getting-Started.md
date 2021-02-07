@@ -3,7 +3,7 @@ Please ensure you have the following installed prior to cloneing this repository
 - Intellij IDEA Community Edition
 - Java EE 1.8 SDK
 - Maven
-- Project Lombok plugin (see instructions below)
+- Project Lombok plugin [(see instructions here)](#)
 - Git
 
 ### Setting up your workspace
