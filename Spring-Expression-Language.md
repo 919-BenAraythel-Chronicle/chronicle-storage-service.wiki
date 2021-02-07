@@ -34,8 +34,8 @@ Note*: In XML configuration, you cannot user < and > symbols from relational ope
 * matches
 
 ## Annotation Example:
-``@Value("#{1 != 1}") // false
-private boolean notEqual;``
+```@Value("#{1 != 1}") // false
+private boolean notEqual;```
 
 @Value("#{1 ne 1}") // false
 private boolean notEquals;
