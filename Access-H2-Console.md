@@ -9,12 +9,12 @@ Make the following changes:
 From:  
 ```
 .antMatchers("/*")
-                        .authenticated()
+    .authenticated()
 ```
 To:  
 ```
 .antMatchers("/*")
-                        .permitAll()
+    .permitAll()
 ```
 Also add the following before the method closes:  
 
