@@ -25,9 +25,9 @@ Also add the following before the method closes:
 Inside application.properties, add the following above `spring.datasource.url`:  
 
 `spring.h2.console.enabled=true`
-----------------------------------------------------------------------  
 
-/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////  
+
+***
 
 Access H2-console:  
 
