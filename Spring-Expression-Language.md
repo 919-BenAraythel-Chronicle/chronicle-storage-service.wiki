@@ -13,8 +13,8 @@ Spring Expressions begin with a # symbols:
 * % (mod)
 
 ## Relational Operators:
-* < (lt)   Less Than
-* > (gt)   Greater Than
+* \< (lt)   Less Than
+* \> (gt)   Greater Than
 * == (eq)  Equals
 * != (ne)  Not Equals
 * <= (le)  Less Than or Equal to
