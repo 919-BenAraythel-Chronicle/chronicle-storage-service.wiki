@@ -5,8 +5,8 @@ Spring Expressions begin with a # symbols:
 #{${someProperty} + 16}
 
 ## Arithmetic Operators:
-* +
-* -
+* \+
+* \-
 * \*
 * ^
 * / (div)
