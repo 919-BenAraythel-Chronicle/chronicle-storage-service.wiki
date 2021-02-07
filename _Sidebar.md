@@ -1,3 +1,3 @@
-* Features
+* 
 * Glossary
 * Code Documentation
