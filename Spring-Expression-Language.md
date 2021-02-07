@@ -35,17 +35,17 @@ Note*: In XML configuration, you cannot user < and > symbols from relational ope
 
 ## Annotation Example:
 ```java
-@Value("#{1 != 1}") // false
+@Value("#{1 != 1}") // returns false
 private boolean notEqual;
 ```
 
 ```java
-@Value("#{1 ne 1}") // false
+@Value("#{1 ne 1}") // returns false
 private boolean notEquals;
 ```
 
 ```java
-@Value("#{'100' matches '\\d+' }") // true
+@Value("#{'100' matches '\\d+' }") // returns true
 private boolean validStringResult;
 ```
 
