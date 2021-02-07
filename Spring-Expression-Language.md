@@ -7,7 +7,7 @@ Spring Expressions begin with a # symbols:
 ## Arithmetic Operators:
 * +
 * -
-* *
+* \*
 * ^
 * / (div)
 * % (mod)
