@@ -34,23 +34,23 @@ Note*: In XML configuration, you cannot user < and > symbols from relational ope
 * matches
 
 ## Annotation Example:
-```@Value("#{1 != 1}") // false
-private boolean notEqual;```
+``@Value("#{1 != 1}") // false
+private boolean notEqual;``
 
-`@Value("#{1 ne 1}") // false`
-`private boolean notEquals;`
+@Value("#{1 ne 1}") // false
+private boolean notEquals;
 
-`@Value("#{'100' matches '\\d+' }") // true`
-`private boolean validStringResult;`
+@Value("#{'100' matches '\\d+' }") // true
+private boolean validStringResult;
 
 ## XML Example:
-`<bean id="spelOperators" class="com.baeldung.spring.spel.SpelOperators">`
-   `<property name="equal" value="#{1 == 1}"/>`
-   `<property name="notEqual" value="#{1 lt 1}"/>`
-   `<property name="greaterThanOrEqual" value="#{someCar.engine.numberOfCylinders >= 6}"/>`
-   `<property name="and" value="#{someCar.horsePower == 250 and someCar.engine.capacity lt 4000}"/>`
-   `<property name="or" value="#{someCar.horsePower > 300 or someCar.engine.capacity > 3000}"/>`
-   `<property name="addString" value="#{someCar.model + ' manufactured by ' + someCar.make}"/>`
-`</bean>`
+> `<bean id="spelOperators" class="com.baeldung.spring.spel.SpelOperators">`
+>   `<property name="equal" value="#{1 == 1}"/>`
+>   `<property name="notEqual" value="#{1 lt 1}"/>`
+>   `<property name="greaterThanOrEqual" value="#{someCar.engine.numberOfCylinders >= 6}"/>`
+>   `<property name="and" value="#{someCar.horsePower == 250 and someCar.engine.capacity lt 4000}"/>`
+>   `<property name="or" value="#{someCar.horsePower > 300 or someCar.engine.capacity > 3000}"/>`
+>   `<property name="addString" value="#{someCar.model + ' manufactured by ' + someCar.make}"/>`
+> `</bean>`
 
 References: https://www.baeldung.com/spring-expression-language
