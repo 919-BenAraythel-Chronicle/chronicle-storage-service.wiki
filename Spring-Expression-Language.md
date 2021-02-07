@@ -2,7 +2,7 @@ Spring Expression Language (SpEL) is an expression language associated with Spri
 
 It can be used in both XML or annotation-based Spring configurations.
 Spring Expressions begin with a # symbols:
-#{${someProperty} + 16}
+`#{${someProperty} + 16}`
 
 ## Arithmetic Operators:
 * \+
