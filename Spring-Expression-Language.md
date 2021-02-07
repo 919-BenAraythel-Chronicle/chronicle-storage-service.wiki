@@ -33,7 +33,7 @@ Note*: In XML configuration, you cannot user < and > symbols from relational ope
 ## Regex Operators:
 * matches
 
-Annotation Example:
+## Annotation Example:
 @Value("#{1 != 1}") // false
 private boolean notEqual;
 
@@ -43,7 +43,7 @@ private boolean notEquals;
 @Value("#{'100' matches '\\d+' }") // true
 private boolean validStringResult;
 
-XML Example:
+## XML Example:
 <bean id="spelOperators" class="com.baeldung.spring.spel.SpelOperators">
    <property name="equal" value="#{1 == 1}"/>
    <property name="notEqual" value="#{1 lt 1}"/>
