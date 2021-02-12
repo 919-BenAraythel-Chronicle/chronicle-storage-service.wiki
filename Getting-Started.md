@@ -9,7 +9,7 @@ Please ensure you have the following installed prior to cloneing this repository
 ### Setting up your workspace
 Clone the repo with:
 
-`git clone https://github.com/Batch-908-AugustDuet/chronicle-storage-service.git`
+`git clone https://github.com/<batch name>/chronicle-storage-service.git`
 
 Once cloned, be sure to checkout the base branch your team will be working off of using
 
