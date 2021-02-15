@@ -1,2 +1,2 @@
-Dummy Text
-* Dummy Definition
+* JUnit Test Suite
+* SpEL
