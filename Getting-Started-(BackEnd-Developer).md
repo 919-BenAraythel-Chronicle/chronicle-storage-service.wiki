@@ -1,6 +1,6 @@
 ### Pre-requisites
 Please ensure you have the following installed prior to cloneing this repository:
-- Intellij IDEA Community Edition
+- Java IDE
 - Java EE 1.8 SDK
 - Maven
 - Project Lombok plugin [(see instructions here)](#)
