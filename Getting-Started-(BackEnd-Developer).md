@@ -28,4 +28,6 @@ Then push your new branch
 
 `git push`
 
+In your code, you must have the `aws.properties` file and necessary firebase credentials that is referenced in the FirebaseInitializer file.
+
 You are good to go!
